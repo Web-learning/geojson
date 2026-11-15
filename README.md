@@ -4,6 +4,23 @@ This is a collection of [GeoJSON files](https://commons.wikimedia.org/wiki/Categ
 ## Data Source
 The data has been sourced from [Open Street Maps][openstreetmap], usually via Overpass Turbo.
 
+## Using Wikimedia Commons
+{
+"license": "CC0-1.0",
+"mediawikiCategories": [
+{"name": "GeoJSON maps of South Africa",
+"sort": ""
+},
+{"name": "Local Municipality",
+"sort": ""
+}
+],
+"zoom": 10,
+"latitude": -33.6,
+"longitude": 26.88,
+"data": {}
+}
+
 ## Using Leaflet
 // -----------------------------------
 ### 1. Discovery 
