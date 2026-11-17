@@ -22,6 +22,8 @@ The data has been sourced from [Open Street Maps][openstreetmap], usually via Ov
 }
 
 ## Using Leaflet
+
+## Using a SVG
 // -----------------------------------
 ### 1. Discovery 
 // -----------------------------------
