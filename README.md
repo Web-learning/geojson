@@ -22,6 +22,24 @@ The data has been sourced from [Open Street Maps][openstreetmap], usually via Ov
 }
 
 ## Using Leaflet
+,
+       {
+      "type": "Feature",
+      "properties": {
+        "name": "Nameless District Municipality",
+        "code": "Dc?",
+        "province": "Province",
+        "district": "District Municipality",
+        "seat": "Seat",
+        "type": "District Municipality",
+        "wikidata": "Q"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates":[[[]]]
+         }
+    },
+
 
 ## Using a SVG
 // -----------------------------------
